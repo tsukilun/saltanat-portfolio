@@ -1,0 +1,33 @@
+@font-face{font-family:Reference Condensed;src:url('reference/mr.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Reference Sans;src:url('reference/mr-med.woff2') format('woff2');font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:Reference Gothic;src:url('reference/ic-med.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Reference Serif;src:url('reference/tp-rg.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Reference Serif;src:url('reference/tp-med.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+/* Selected in /font-options.html: Sofia Sans Regular for reading and
+   Fira Sans Extra Condensed ExtraBold for headings and large copy.
+   Ordinary reading and display slots preserve reference Latin glyphs.
+   Narrative also uses Fira's Latin to keep mixed-script sentences cohesive.
+   Static faces cover existing role weights without synthetic bold. */
+@font-face{
+  font-family:'Sofia Sans';
+  font-style:normal;
+  font-weight:400 600;
+  font-display:swap;
+  src:url('cyrillic/sofia-regular.woff2') format('woff2');
+  unicode-range:U+0301,U+0400-052F,U+1C80-1C8A,U+2116,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+@font-face{
+  font-family:'Fira Sans Extra Condensed';
+  font-style:normal;
+  font-weight:400 800;
+  font-display:swap;
+  src:url('cyrillic/fira-extrabold.woff2') format('woff2');
+  unicode-range:U+0301,U+0400-052F,U+1C80-1C8A,U+2116,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+@font-face{
+  font-family:'Fira Sans Narrative';
+  font-style:normal;
+  font-weight:800;
+  font-display:swap;
+  src:url('cyrillic/fira-extrabold.woff2') format('woff2');
+}

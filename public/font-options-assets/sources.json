@@ -1,0 +1,50 @@
+[
+  {
+    "key": "sofia-title",
+    "weight": 900,
+    "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/sofiasanscondensed/SofiaSansCondensed[wght].ttf",
+    "bytes": 22176
+  },
+  {
+    "key": "sofia-body",
+    "weight": 400,
+    "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/sofiasans/SofiaSans[wght].ttf",
+    "bytes": 20580
+  },
+  {
+    "key": "fira-title",
+    "weight": 800,
+    "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/firasansextracondensed/FiraSansExtraCondensed-ExtraBold.ttf",
+    "bytes": 44956
+  },
+  {
+    "key": "fira-body",
+    "weight": 400,
+    "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/firasans/FiraSans-Regular.ttf",
+    "bytes": 41256
+  },
+  {
+    "key": "oswald-title",
+    "weight": 700,
+    "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/Oswald[wght].ttf",
+    "bytes": 22888
+  },
+  {
+    "key": "onest-body",
+    "weight": 400,
+    "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/onest/Onest[wght].ttf",
+    "bytes": 21476
+  },
+  {
+    "key": "pt-title",
+    "weight": 700,
+    "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptsansnarrow/PT_Sans-Narrow-Web-Bold.ttf",
+    "bytes": 109360
+  },
+  {
+    "key": "pt-body",
+    "weight": 400,
+    "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptsans/PT_Sans-Web-Regular.ttf",
+    "bytes": 100656
+  }
+]

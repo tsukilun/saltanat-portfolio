@@ -1,0 +1,25 @@
+{
+  "name": "saltanat-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "test:ui": "node scripts/check-reference-ui.mjs",
+    "test:replay": "node scripts/check-return-replay.mjs",
+    "test:titles": "node scripts/check-title-fit.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "playwright": "1.65.2",
+    "typescript": "^5.9.3"
+  }
+}
