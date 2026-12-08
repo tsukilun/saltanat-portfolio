@@ -105,20 +105,23 @@ export default function PortfolioExperience({initialMode='work'}:{initialMode?:M
   useEffect(()=>{
     const state=drag.current;
     function down(e:PointerEvent){
-      if(e.button!==0||e.pointerType==='touch'||caseId||pendingCase||transitioning)return;
+      // Portrait keeps the browser's vertical scrolling. Wide layouts also accept a finger drag.
+      if(e.button!==0||!e.isPrimary||state.active||(e.pointerType==='touch'&&mobile)||caseId||pendingCase||transitioning)return;
       const el=e.target as HTMLElement;if(!el.closest('.scene-viewport')||el.closest('a,input,textarea,[data-no-drag]'))return;
       state.active=true;state.moved=false;state.startX=state.lastX=e.clientX;state.startY=e.clientY;state.startTarget=mobile?scrollY:position.current;state.lastTime=e.timeStamp;state.speed=0;state.pointerId=e.pointerId;
     }
     function move(e:PointerEvent){
-      if(!state.active)return;
+      if(!state.active||e.pointerId!==state.pointerId)return;
       const delta=mobile?state.startY-e.clientY:state.startX-e.clientX;
       if(!state.moved&&Math.abs(delta)<6)return;
+      if(!state.moved&&e.pointerType==='touch'&&Math.abs(state.startY-e.clientY)>Math.abs(delta)){state.active=false;return;}
       if(!state.moved){state.moved=true;setDragging(true);viewport.current?.setPointerCapture(e.pointerId);}
       e.preventDefault();
       state.speed=(state.lastX-e.clientX)/Math.max(1,e.timeStamp-state.lastTime);state.lastX=e.clientX;state.lastTime=e.timeStamp;
       if(mobile)scrollTo(0,state.startTarget+delta);else{directScroll.current=true;target.current=state.startTarget+delta;}
     }
-    function up(){
+    function up(e:PointerEvent|FocusEvent){
+      if('pointerId' in e&&e.pointerId!==state.pointerId)return;
       if(!state.active)return;
       state.active=false;
       if(state.moved){state.ignoreClickUntil=performance.now()+220;setDragging(false);if(viewport.current?.hasPointerCapture(state.pointerId))viewport.current.releasePointerCapture(state.pointerId);}

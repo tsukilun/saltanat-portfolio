@@ -30,8 +30,11 @@ npm run typecheck
 npm run test:ui
 npm run test:titles
 npm run test:replay
+npm run test:touch
 ```
 
 Browser checks use a local static preview at `http://127.0.0.1:4173`. `test:ui` also accepts `PORTFOLIO_URL` for another URL, including a GitHub Pages project path. Playwright requires Chrome.
+
+Wide layouts support horizontal finger swipes as well as mouse dragging, wheel and keyboard navigation. Portrait phones retain native vertical scrolling. `test:touch` uses synthesized Chromium touch input to check landscape swipes, project taps, case scrolling, the infinite loop and orientation changes; it also accepts `PORTFOLIO_URL`.
 
 Assets and font provenance are documented in `ASSETS.md`; supplied font licenses accompany the files.
