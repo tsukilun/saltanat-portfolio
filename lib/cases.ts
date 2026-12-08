@@ -85,7 +85,7 @@ export const portfolioCases: PortfolioCase[] = [
       "Семантический поиск и озвучка статей."
     ],
     "role": "Фронтенд и AI-пайплайны",
-    "result": "Редактор, поиск и озвучка на EN / RU / KZ",
+    "result": "2-е место · Decentrathon 3.0 · DepaTeam",
     "stack": [
       "Rust / Axum",
       "Qdrant",
